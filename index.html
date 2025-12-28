@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Adelita 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', cursive;
+    background: linear-gradient(180deg, #ff9a9e, #fad0c4);
+    color: #fff;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.photos {
+    margin: 20px 0;
+}
+
+.photos img {
+    width: 80%;
+    max-width: 300px;
+    border-radius: 20px;
+    margin: 10px 0;
+    box-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+/* VIDEO */
+video {
+    width: 90%;
+    max-width: 350px;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+.message {
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 1.2em;
+}
+
+/* Corazones */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    color: red;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+button {
+    background: #ff4d6d;
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- VIDEO -->
+<video id="video" loop>
+    <source src="Mi Compañera de Batalla.mp4" type="video/mp4">
+    Tu navegador no soporta videos.
+</video>
+
+<button onclick="playVideo()">🎬 Reproducir video</button>
+
+<div class="container">
+    <h1>💖 Para mi Adelita 💖</h1>
+
+    <div class="photos">
+        <img src="Denisse.jpeg" alt="Mi amor">
+        <img src="adelita1.jpeg" alt="Mi vida">
+    </div>
+
+    <div class="message">
+        <p>
+            Mi vida Adelita ❤️<br><br>
+            Perdón por el día que olvidé celebrar,
+            tu cumpleaños merecía el cielo y más.
+            No fue desamor, fue confusión,
+            porque tú vives siempre en mi corazón.
+            <br><br>
+            Como un late game, mi amor creció,
+            más fuerte, más firme que la conexión.
+            Si la distancia quiere ganar,
+            mi amor por ti la va a derrotar.
+            <br><br>
+            Como en Mobile Legends 🎮, contigo siempre quiero jugar  
+            en el mismo equipo, protegerte, cuidarte  
+            y ganar todas las batallas de la vida juntos 💘.
+            <br><br>
+            Te amo con todo mi corazón 💖🌹
+        </p>
+    </div>
+
+    <div class="footer">
+        💗 Siempre estare contigo💗
+    </div>
+</div>
+
+<script>
+function playVideo() {
+    document.getElementById("video").play();
+}
+
+// Crear corazones flotando
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}, 500);
+</script>
+
+</body>
+</html>
